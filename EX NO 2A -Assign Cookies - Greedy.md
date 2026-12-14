@@ -26,8 +26,8 @@ Each child i has a greed factor g[i], which is the minimum size of a cookie that
 ## Program:
 ```
 /*
-Developed by: BARATHRAJ K
-Register Number:  212224230033
+Developed by: LOGESH B
+Register Number:  212224110034
 */
 
 import java.util.*;
