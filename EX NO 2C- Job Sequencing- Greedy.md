@@ -20,8 +20,8 @@ To write a Java program using the **Greedy Approach** to schedule jobs before th
 ## Program:
 ```
 /*
-Developed by: BARATHRAJ K
-Register Number:  212224230033
+Developed by: LOGESH B
+Register Number:  212224110034
 */
 import java.util.*;
 
