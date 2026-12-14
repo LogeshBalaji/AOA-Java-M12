@@ -29,8 +29,8 @@ If it is not possible to reach the end, return -1.
 ## Program:
 ```
 /*
-Developed by: BARATHRAJ K
-Register Number:  212224230033
+Developed by: LOGESH B
+Register Number:  212224110034
 */
 import java.util.Scanner;
 
